@@ -5,23 +5,35 @@
 
 **Linux(WSL) / macOS:**
 
-- Запустите терминал в папке `tgbot` и введите команду :
+- Запустите терминал в папке, где хотите хранить репозиторий проекта и введите команды :
 
 ```bash
->.../tgbot
+>.../work
+git clone https://github.com/GronDS/tg-passes-bot.git
+cd tg-passes-bot
 bash ./install.sh
 ```
 
 
 # **Регулярный запуск**
 
-- Запустите терминал в папке `tgbot` и введите команды :
+- Запустите терминал в папке `tg-passes-bot` и введите команды :
 
 **Linux(WSL) / macOS:**
 
 ```bash
->.../tgbot
+>.../tg-passes-bot
 bash ./start.sh
 ```
 
 - Для прерывания работы бота нажмите `Ctrl+C` в терминале (дважды).
+
+# **Обновление**
+
+- Запустите терминал в папке `tg-passes-bot` и введите команду:
+
+**Linux(WSL) / macOS:**
+
+```bash
+bash ./update.sh
+```
